@@ -1,6 +1,7 @@
 0. Overview
 
-Repeated Measures (RM) is open-source software for conducting laboratory experiments for measuring human responses, with specialized devices. The software is written in [MATLAB http://www.mathworks.com.au/products/matlab/], which is a high-level computer language with extensive support for numerical calculations. The heart of the RM software is the [Psychophyiscs Toolbox (PTB) http://psychtoolbox.org], a software package for vision research that establishes interfaces between Matlab and the computer hardware such as keyboards, mouse, monitor etc. The software provides core routines for designing customized experiments and storing experimental data for further analysis. Potential applications of the software include research into visual psychophysics and human motor control.
+Repeated Measures (RM) is open-source software for conducting laboratory experiments for measuring human responses, with specialized devices. The software is written in 
+MATLAB, which is a high-level computer language with extensive support for numerical calculations. The heart of the RM software is the Psychophyiscs Toolbox (PTB) ( http://psychtoolbox.org ), a software package for vision research that establishes interfaces between Matlab and the computer hardware such as keyboards, mouse, monitor etc. The software provides core routines for designing customized experiments and storing experimental data for further analysis. Potential applications of the software include research into visual psychophysics and human motor control.
 
 1. System requirements
 
@@ -23,7 +24,7 @@ Table 1: List of devices and their respective server and client name used in the
 |-
 | Fastrak || fastrakserver || fastrakclient || -
 |-
-| CyberGlove || gloveserver || gloveclient || Virtual Hand SDK (http://cyberglovesystems.com/support/downloads)
+| CyberGlove || gloveserver || gloveclient || Virtual Hand SDK http://cyberglovesystems.com/support/downloads
 |}
 
 2. Supported devices
@@ -31,11 +32,11 @@ The RM software supports a wide range of motion capturing devices along with the
 # Keyboard, any standard keyboard
 # Mouse, any standard mouse 
 # Video capturing device such as webcam 
-# ButtonBox, response buttons connected to a Measurement Computing (http://www.mccdaq.com) digital I/O board (tested on PCI-DIO24 Series only, but should work with any Measurent computing device that is supported by the MCC universal library). 
-# Optotrak, an optical motion capture system manufactured by Northern Digital Inc.                            (http://www.ndigital.com)
-# Tablet, a WACOM graphics tablet (http://www.wacom.com/).  
-# Fastrak, a magnetic motion tracking system manufactured by Polhemus. (http://www.polhemus.com)
-# CyberGlove, a glove-based motion capture system manufactured by CyberGlove Systems. (http://cyberglovesystems.com/)
+# ButtonBox, response buttons connected to a Measurement Computing ( http://www.mccdaq.com ) digital I/O board (tested on PCI-DIO24 Series only, but should work with any Measurent computing device that is supported by the MCC universal library). 
+# Optotrak, an optical motion capture system manufactured by Northern Digital Inc.                            ( http://www.ndigital.com )
+# Tablet, a WACOM graphics tablet ( http://www.wacom.com/ ).  
+# Fastrak or Liberty, magnetic motion tracking systems manufactured by Polhemus. ( http://www.polhemus.com )
+# CyberGlove, a glove-based motion capture system manufactured by CyberGlove Systems. ( http://cyberglovesystems.com/ )
 
 3. How to start
 
