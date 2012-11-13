@@ -170,7 +170,16 @@ Table 4:  A sample protocol file describing an experiment containing one trial o
       <recordingTime>  4 </recordingTime>
       <textFeedback> 1  </textFeedback>
       <waitTimeBefore> 2 </waitTimeBefore>
-      <targetType>  5 </targetType>
+      <targetType> 
+          <keyboard>
+            <keytopress>
+               z
+            </keytopress>
+            <keytopress>
+               m
+            </keytopress>
+           </keyboard>
+       </targetType>
       <starttrial> keyboard </starttrial>
    </common>
    <trial>
