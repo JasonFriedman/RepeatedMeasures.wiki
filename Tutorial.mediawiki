@@ -283,5 +283,5 @@ On completion of the trials, the client sends ‘closedevice’ request over the
 
 7. How to run a first experiment
 
-In the sampleexperiments directory, there are several examples of sample experiments which can be run
+In the sampleexperiments directory, there are several examples of [[sample experiments]] which can be run. 
 
