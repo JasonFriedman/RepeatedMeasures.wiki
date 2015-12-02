@@ -241,19 +241,23 @@ Table 5: Start trial. The table shows the alternative options and their respecti
 {| class="wikitable"
 | Code || Description
 |-
+| button   || wait for button press (using a button box connected to a DAQ card)
+|-
 | dontWait || auto start of a trial (no wait)
 |-
 | keyboard || wait for keyboard space bar (although this can be used when recording from another device)
 |-
-| button   || wait for button press (using a button box connected to a DAQ card)
+| mouseClick || Press the mouse button
+|-
+| mouseInBox || Mouse is in a box
 |-
 | pedal	   || wait for right foot pedal press (right only), of the type that come with USB steering wheels
 |-
 | stylusButton || wait for button on tablet stylus
 |-
-| mouseClick || Press the mouse button
-|-
 | targetInSpace || Move the markers into a certain area of space
+|-
+| trigger || Start when an external trigger is received (e.g. from another device)
 |}
 Besides this, the package also provides options for quitting a trial and jumps to the next or previous trial. If you press ‘q’, it will quit both the trial and the experiment itself. In order to jump to the next trial, press ‘n’, and press ‘p’ for previous trial.
 
