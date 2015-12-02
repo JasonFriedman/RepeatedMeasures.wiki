@@ -22,8 +22,12 @@ Table 1: List of devices and their respective server and client name used in the
 |-
 | Tablet || tabletserver || tabletclient || Wacom bundle software http://wtc.wacom.com/downloads
 |-
-| Fastrak || fastrakserver || fastrakclient || -
+| Polhemus Fastrak || fastrakserver || fastrakclient || -
 |-
+| Polhemus Liberty || libertyserver || libertyclient || -
+| -
+| Ascension trakStar || trakStarserver || trakStarclient || trakStar API and matlab demo
+| -
 | CyberGlove || gloveserver || gloveclient || Virtual Hand SDK http://cyberglovesystems.com/support/downloads
 |}
 
@@ -36,6 +40,7 @@ The RM software supports a wide range of motion capturing devices along with the
 # Optotrak, an optical motion capture system manufactured by Northern Digital Inc.                            ( http://www.ndigital.com )
 # Tablet, a WACOM graphics tablet ( http://www.wacom.com/ ).  
 # Fastrak or Liberty, magnetic motion tracking systems manufactured by Polhemus. ( http://www.polhemus.com )
+# fastTrak, magnetic motion tracking systems manufactured by Ascension. ( http://http://www.ascension-tech.com/ )
 # CyberGlove, a glove-based motion capture system manufactured by CyberGlove Systems. ( http://cyberglovesystems.com/ )
 
 3. How to start
@@ -284,4 +289,3 @@ On completion of the trials, the client sends ‘closedevice’ request over the
 7. How to run a first experiment
 
 In the sampleexperiments directory, there are several examples of [[sample experiments]] which can be run. 
-
