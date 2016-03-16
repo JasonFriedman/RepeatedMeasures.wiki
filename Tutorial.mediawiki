@@ -20,7 +20,7 @@ Table 1: List of devices and their respective server and client name used in the
 |-
 | Optotrak || optotrakserver || optotrakclient || Matlab Optotrak toolbox http://webapp6.rrz.uni-hamburg.de/allpsy/vf/OptotrakToolbox and Optotrak APIs
 |-
-| Tablet || tabletserver || tabletclient || Wacom bundle software http://wtc.wacom.com/downloads
+| Tablet || tabletserver || tabletclient || Wacom bundle software http://www.wacom.com/en-us/support/product-support/drivers
 |-
 | Polhemus Fastrak || fastrakserver || fastrakclient || -
 |-
